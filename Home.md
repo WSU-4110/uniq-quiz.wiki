@@ -11,7 +11,7 @@
 ***
 The Team of this Project:
 * Hayley Spellicy-Ryan
-* Yidou Chen
+* Yiduo Chen
 * Keegan Miller
 * Paul Mann
 * Trevor Harris
