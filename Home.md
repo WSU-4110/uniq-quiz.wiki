@@ -13,7 +13,7 @@
 
 
 ***
-### Team:
+### Team
 * Hayley Spellicy-Ryan (hayleysr)
 * Yiduo Chen (TheApathetic1)
 * Keegan Miller (KeeganM-02)
