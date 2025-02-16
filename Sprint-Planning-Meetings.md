@@ -15,3 +15,17 @@ Date: January 21st, 2025
 - Database: Keegan, Yiduo, Paul, Hayley 
 - Security: Keegan, Paul, Hayley 
 - Quality Control: Trevor, Paul
+
+# Sprint 2
+Attendees: Hayley, Keegan, Paul, Yiduo\
+Date: February 16th, 2025
+### Goal
+- Communicate with websockets: send information between player and host
+- Progress through a game: create a game, join a game, play a game, and finish a game
+- View and manage groups: interface for interacting with groups
+### To-Do
+- Hayley: Game flow for hosting game and associated pages
+- Keegan: Websockets, database reconfiguration, api endpoints
+- Paul: Game flow for joining game and associated pages
+- Trevor: Profiles page
+- Yiduo: Groups page
