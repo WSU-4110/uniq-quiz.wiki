@@ -41,3 +41,21 @@ Date: February 4th, 2025
 - Paul: Add login front-end, debug auth.
 - Trevor: Make main page responsive, create pathway for users not logged in.
 - Yiduo: Populate and style navbar, make navbar responsive. 
+
+# 2/18 Scrum Meeting
+Attendees: Hayley, Keegan, Paul, Trevor, Yiduo\
+Date: February 18th, 2025
+- Members discussed progress for Sprint 2
+### Sprint 2 Progress
+- Hayley: Implemented site mockup redesigns, standardized CSS, started planning game flow
+- Keegan: Fixed database to include auth, update signup to interact with user back-end
+- Paul: Redesigned site mockups, started planning game flow
+- Yiduo: Start progress on groups page
+- Trevor: Start progress on profiles page
+
+### Sprint 2 Todo
+- Hayley: Complete CSS standardization, setup routing to address signup bug and check cookies, finish planning game flow, start game host functionality
+- Keegan: Set up websocket connectivity, redesign database to account for live gameplay, start learning front-end
+- Paul: Finish planning game flow, start game player functionality
+- Yiduo: Continue progress on groups page
+- Trevor: Continue progress on profiles page
