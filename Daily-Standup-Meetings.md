@@ -59,3 +59,21 @@ Date: February 18th, 2025
 - Paul: Finish planning game flow, start game player functionality
 - Yiduo: Continue progress on groups page
 - Trevor: Continue progress on profiles page
+
+# 2/25 Scrum Meeting
+Attendees: Hayley, Keegan, Paul, Trevor, Yiduo\
+Date: February 25th, 2025
+- Members discussed progress for Sprint 2
+### Sprint 2 Progress
+- Hayley: Debugged auth router, created auth provider, created React front-end lobby, and connected users to lobby with websockets
+- Keegan: Create websocket back-end, created HTML front-end lobby template, connected users to lobby with websockets, updated routes, updated database to accommodate game information
+- Paul: Created player client, created state machine for gameplay and debugged state swapping, created user interface for questions, created information bar to display join code and player information
+- Trevor: Created profile page main layout, created section to display stats, formatted decks for smaller inset
+- Yiduo: Create groups page template, started CRUD operations, implemented CSS stylings
+
+### Sprint 2 Todo
+- Hayley: Refine and debug React front-end lobby, restructure and globalize websocket architecture, pass websocket information to game lobby and configure data sharing in live game
+- Keegan: Configure data sharing in live game, continue connecting websocket and game data to back-end, edit groups database to display new data
+- Paul: Configure data sharing in live game, connect gameplay front-end to lobby and websocket front-end, continue creating pages for live gameplay
+- Trevor: Add back-end requests to profile page, format inset for profile and groups
+- Yiduo: Complete back-end requests to groups page, create interface for viewing groups page items
