@@ -29,3 +29,18 @@ Date: February 16th, 2025
 - Paul: Game flow for joining game and associated pages
 - Trevor: Profiles page
 - Yiduo: Groups page
+
+# Sprint 3
+Attendees: Hayley, Keegan, Paul, Yiduo\
+Date: March 7th, 2025
+### Goal
+- Gameplay should be fully functional with minimal bugs
+- Groups should be fully functional, with a social media aspect, database interactions, and integration with gameplay and deck access
+- Profiles should be functional, customizable, and visible
+- Fix most bugs
+- Deploy website to server
+### To-do
+- Hayley: Finish game functionality websockets, work on miscellaneous (likes, filtering, standardization, bugs, assistance)
+- Keegan: Finish backend functionality websockets, RLS/Privacy, private users, liked and group decks and the corresponding fetch requests, anonymous users (if we get to it)
+- Paul: Finish game functionality front-end, work on miscellaneous (likes, filtering, standardization, bugs, assistance)
+- Yiduo: Create groups page and complete functionality relating to it
