@@ -27,19 +27,14 @@ Stop doing: Lackluster code reviews, cramming to finish large chunks of function
 - Keegan\
 Start doing: Create database restructuring and websocket functionality for group decks and liked decks\
 Continue doing: Manage websocket back-end functionality, database design and route/controller hooks\
-Stop doing:\
 - Paul\
 Start doing: Prepare app for server deployment, refine CSS, general front-end debugging\
 Continue doing: Design, refine, and limit-test front-end gameplay\
-Stop doing:\
 - Yiduo\
 Start doing: Minor bug fixes and inconsistency fixes\
-Continue doing:\
-Stop doing:\
 - Trevor\
 Start doing: Create profile edit / settings page\
 Continue doing: Create profile pages for viewing self and others\
-Stop doing:\
 
 Group
 - Start doing: More detail in code reviews, increase pace to meet deadlines
