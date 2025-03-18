@@ -31,7 +31,7 @@ Continue doing: Manage websocket back-end functionality, database design and rou
 Start doing: Prepare app for server deployment, refine CSS, general front-end debugging\
 Continue doing: Design, refine, and limit-test front-end gameplay\
 - Yiduo\
-Start doing: Minor bug fixes and inconsistency fixes\
+Start doing: Minor bug fixes and inconsistency fixes
 - Trevor\
 Start doing: Create profile edit / settings page\
 Continue doing: Create profile pages for viewing self and others\
