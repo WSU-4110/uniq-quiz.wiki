@@ -77,3 +77,22 @@ Date: February 25th, 2025
 - Paul: Configure data sharing in live game, connect gameplay front-end to lobby and websocket front-end, continue creating pages for live gameplay
 - Trevor: Add back-end requests to profile page, format inset for profile and groups
 - Yiduo: Complete back-end requests to groups page, create interface for viewing groups page items
+
+
+# 3/18 Scrum Meeting
+Attendees: Hayley, Keegan, Paul, Trevor, Yiduo\
+Date: March 18th, 2025
+- Members discussed progress for Sprint 3
+### Sprint 3 Progress
+- Hayley: Continued websocket connections to send data between host, join, and websocket manager. Debugged existing websocket connections. Integrated with new code. Handled auth bug with frequent signouts. Overhauled state machine. End game saves data.
+- Keegan: Designed and created database relations to support liked decks and group decks. Updated routes and controllers to include these.
+- Paul: Continued gameplay debugging and design. Handled bugs with game flow, visual bugs, and design. Debugged dev server deploy script. Implemented timer and shuffle toggle for host game customization. Added shuffle algorithm. Created objects for managing game state and accuracy.
+- Trevor: Continued work on profile page main layout. Started redesign of settings to allow changes to profiles.
+- Yiduo: 
+
+### Sprint 3 Todo
+- Hayley: Refactor use case for host game. Sync player and host game pages. Convert fetch requests to axios. Redesign CSS for both. Start on groups.
+- Keegan: Continue back-end and database relations. Start implementing front-end liked decks if time permits.
+- Paul: Standardize environmental variables to swap between localhost and dev server. Continue debugging gameflow.
+- Trevor: Add profile page routing, so that you can view the profile of other users.
+- Yiduo: Manage minor bug fixes.
