@@ -96,3 +96,21 @@ Date: March 18th, 2025
 - Paul: Standardize environmental variables to swap between localhost and dev server. Continue debugging gameflow.
 - Trevor: Add profile page routing, so that you can view the profile of other users.
 - Yiduo: Manage minor bug fixes.
+
+# 4/1 Scrum Meeting
+Attendees: Hayley, Keegan, Paul, Trevor, Yiduo\
+Date: April 1st, 2025
+- Members discussed progress for Sprint 3
+### Sprint 3 Progress
+- Hayley: Created group viewer page that can browse and manage group membership and display other groups. Created individual group viewer that displays information about the group, like leaderboard, roster, and group decks. Configured env variables for api calls.
+- Keegan: Added functionality to decks page to filter by user, liked, and all decks. 
+- Paul: Overhauled and debugged gameplay mechanics. Game initialization changed to call back-end and send relevant information to front-end. Scoring debugged to mostly work. Leaderboard now reliably saves data and accurately displays after all rounds. Refactored websocket functionality to support these changes. Standardized back-end requests to use axios.
+- Trevor: Created profile customizer that can toggle profile as public or private. 
+- Yiduo: 
+
+### Sprint 3 Todo
+- Hayley: Finish group pages: display group information, check for group membership when browsing groups. Add ability to view other profiles and link to profiles when users appear. Customize CSS for host and join pages.
+- Keegan: Implement filtering in decks, add like button to decks, fix back button glitch on decks.
+- Paul: Fix visual bug on leaderboard. Finish fixing up host game and implement those changes to player game.
+- Trevor: Add ability to change username. Add profile pictures. Add ability to view other profiles.
+- Yiduo: Manage minor bug fixes.
