@@ -97,7 +97,7 @@ Date: March 18th, 2025
 - Trevor: Add profile page routing, so that you can view the profile of other users.
 - Yiduo: Manage minor bug fixes.
 
-# 3/18 Scrum Meeting
+# 3/25 Scrum Meeting
 Attendees: Keegan, Paul, Trevor, Yiduo\
 Date: March 25th, 2025
 - Members discussed progress for Sprint 3
@@ -105,7 +105,7 @@ Date: March 25th, 2025
 - Hayley: Out for health reasons.
 - Keegan: Added functionality to buttons on Decks page, updated database and API calls
 - Paul: Continued gameplay debugging and design. Handled bugs with game flow, visual bugs, and design. Debugged dev server deploy script. Further work on Host end of gameplay.
-- Trevor: Attempted to deal with issue with profiles page, running into issue.
+- Trevor: Redesigned buttons in UserSettings as well as fixed a bug relating to being unable to see stats.
 - Yiduo: Managed minor bug fixes
 
 ### Sprint 3 Todo
