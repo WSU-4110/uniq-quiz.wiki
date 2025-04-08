@@ -132,3 +132,21 @@ Date: April 1st, 2025
 - Paul: Fix visual bug on leaderboard. Finish fixing up host game and implement those changes to player game.
 - Trevor: Add ability to change username. Add profile pictures. Add ability to view other profiles.
 - Yiduo: Manage minor bug fixes.
+
+# 4/8 Scrum Meeting
+Attendees: Hayley, Keegan, Paul, Trevor, Yiduo\
+Date: April 8st, 2025
+- Members discussed progress for Sprint 3
+### Sprint 3 Progress
+- Hayley: Finished group pages. Started test configuration and research
+- Keegan: Added filter button to decks and back-end routes to match
+- Paul: Game is mostly functional now. Extensive debugging: leaderboard, player and host sync
+- Trevor: Started debugging ability to change usernames
+- Yiduo: QOL
+
+### Sprint 3 Todo
+- Hayley: Setup unit tests, create profile viewer, fix host and join css, bonus bug fixes
+- Keegan: Fix signup glitch, add like button to decks
+- Paul: Finalize bug fixes on gameplay: scoring, visual, stress test, fix host and join css, error page for game, proper loading screen with timeout for users who can't connect
+- Trevor: Finish adding ability to change usernames
+- Yiduo: Fix click button instead of text, fix signup debug messages
