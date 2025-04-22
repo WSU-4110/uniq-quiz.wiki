@@ -51,7 +51,7 @@ Finished Decks page, added multiple buttons and functionalities. Helped with bac
 - Paul\
 Finished game logic and multiplayer experience for both host and player side, implemented functional leaderboard,  deployed project to final server. Continued work with websockets. Tested final server product. Extensive debugging.
 - Yiduo\
-Added 
+Fixed debug messages, added requirements to show when signing up for profile, minor bug fixes.
 - Trevor\
 Finished profile page and functionality, including profile pictures and viewing others' profiles.
 
