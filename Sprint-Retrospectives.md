@@ -40,3 +40,22 @@ Group
 - Start doing: More detail in code reviews, increase pace to meet deadlines
 - Continue doing: IRL meetings before presentations work well for consolidating and polishing demos
 - Stop doing: Having incomplete membership at meetings
+
+# Sprint 3 Retrospective
+Date: April 21st, 2025\
+Individuals
+- Hayley\
+Finished Groups page and Group Viewer, customized CSS for host/join pages. Implemented ability to view other profiles/link to profiles when a User joins a group. Implemented browsing other groups. Provided help to all other aspects of project, set up unit testing.
+- Keegan\
+Finished Decks page, added multiple buttons and functionalities. Helped with back end issues. Implemented ability to like/unlike decks, both on front-end and database. Implemented Liked and Group Decks.
+- Paul\
+Finished game logic and multiplayer experience for both host and player side, implemented functional leaderboard,  deployed project to final server. Continued work with websockets. Tested final server product. Extensive debugging.
+- Yiduo\
+Added 
+- Trevor\
+Finished profile page and functionality, including profile pictures and viewing others' profiles.
+
+Group
+- Finalize gameplay loop/multiplayer experience
+- Finish all pages (Groups, Decks, Profiles) and all functionality within each page
+- Deploy project to live-hosted server
