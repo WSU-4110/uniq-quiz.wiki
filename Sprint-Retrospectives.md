@@ -45,7 +45,7 @@ Group
 Date: April 21st, 2025\
 Individuals
 - Hayley\
-Finished Groups page and Group Viewer, customized CSS for host/join pages. Implemented ability to view other profiles/link to profiles when a User joins a group. Implemented browsing other groups. Implemented ability to view other people's profiles. Provided help to all other aspects of project, set up unit testing.
+Finished Groups page and Group Viewer, customized CSS for host/join pages. Implemented ability to view other profiles/link to profiles when a User joins a group. Implemented browsing other groups. Provided help to all other aspects of project, set up unit testing.
 - Keegan\
 Finished Decks page, added multiple buttons and functionalities. Helped with back end issues. Implemented ability to like/unlike decks, both on front-end and database. Implemented Liked and Group Decks.
 - Paul\
