@@ -45,7 +45,7 @@ Group
 Date: April 21st, 2025\
 Individuals
 - Hayley\
-Finished Groups page and Group Viewer, customized CSS for host/join pages. Implemented ability to view other profiles/link to profiles when a User joins a group. Implemented browsing other groups. Provided help to all other aspects of project, set up unit testing.
+Finished Groups page and Group Viewer, customized CSS for host/join pages. Implemented ability to view other profiles/link to profiles when a User joins a group. Implemented browsing other groups. Implemented ability to view other people's profiles. Provided help to all other aspects of project, set up unit testing.
 - Keegan\
 Finished Decks page, added multiple buttons and functionalities. Helped with back end issues. Implemented ability to like/unlike decks, both on front-end and database. Implemented Liked and Group Decks.
 - Paul\
@@ -53,7 +53,7 @@ Finished game logic and multiplayer experience for both host and player side, im
 - Yiduo\
 Fixed debug messages, added requirements to show when signing up for profile, minor bug fixes.
 - Trevor\
-Finished profile page and functionality, including profile pictures and viewing others' profiles.
+Finished profile page and functionality, including profile pictures and username changes.
 
 Group
 - Finalize gameplay loop/multiplayer experience
